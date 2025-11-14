@@ -1,0 +1,17 @@
+{
+    "invalid_username_user_data": {
+        "username": "invalid_username",
+        "password": "invalid_password",
+        "expected_return": "Username is required"
+    },
+    "invalid_password_user_data": {
+        "username": "standard_user",
+        "password": "invalid_password",
+        "expected_return": "Password is required"
+    },
+    "valid_user_data": {
+        "username": "standard_user",
+        "password": "secret_sauce",
+        "expected_return": "Swag Labs"
+    }
+}
